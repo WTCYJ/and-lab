@@ -111,3 +111,26 @@
   github: ""
   blog: https://gahyun0123.tistory.com/
   email: ""
+
+- key: haeun
+  name: 김하은
+  handle: Haeun322
+  role: 리버싱·임베디드 연구원
+  affiliations:
+    - 화이트햇스쿨 4기
+    - 경희대학교 컴퓨터공학과 HacKHU
+    - 한국디지털미디어고등학교 21HD (Graduated)
+  career:
+    - status: 현
+      title: 경희대학교 HacKHU 부회장
+    - status: 전
+      title: 한국디지털미디어고등학교 STEALTH 21기 부회장
+    - title: 3rd Place, whitehat2026
+    - title: Gold Award, 5th Code Fair Hackathon
+    - title: 1st Place, 15th & 16th Suwon Information Science Festival
+    - title: 1st Place, 14th & 15th National Student Robotics Competition
+  areas: [reversing, 포너블, 임베디드, hardware]
+  bio: AND-LAB에서 리버싱과 임베디드·하드웨어를 연구합니다.
+  github: Haeun322
+  blog: ""
+  email: ""
