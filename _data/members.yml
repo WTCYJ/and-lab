@@ -134,3 +134,24 @@
   github: Haeun322
   blog: ""
   email: ""
+
+- key: danielcho
+  name: 조민규
+  handle: danielcho02
+  role: 포너블·리버싱 연구원
+  affiliations:
+    - 화이트햇스쿨 4기
+    - 경희대학교 컴퓨터공학과 HacKHU 회장
+    - 경희대학교 PWNLAB
+  career_label: 활동
+  career:
+    - title: HITCON CTF 2026 4th
+      org: Team Korea Hacking Club Alliance
+    - title: AI Bootcamp Innovation Challenger 2026 Minister of Education Award
+      org: Team CheshireCat
+  areas: [포너블, reversing]
+  bio: AND-LAB에서 포너블과 리버싱을 연구합니다.
+  github: danielcho02
+  blog: https://danielcho02.github.io/
+  linkedin: https://www.linkedin.com/in/minkyu-cho-75b885345/
+  email: ""

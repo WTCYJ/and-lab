@@ -41,10 +41,11 @@ permalink: /team/
       <ul class="chips">{% for a in m.areas %}<li>{{ site.topics[a].name | default: a }}</li>{% endfor %}</ul>
       {% endif %}
 
-      {%- if m.github != "" or m.blog != "" or m.email != "" -%}
+      {%- if m.github != "" or m.blog != "" or m.email != "" or m.linkedin -%}
       <p class="team-links mono">
         {% if m.github != "" %}<a href="https://github.com/{{ m.github }}">GitHub ↗</a>{% endif %}
         {% if m.blog != "" %}<a href="{{ m.blog }}">Blog ↗</a>{% endif %}
+        {% if m.linkedin %}<a href="{{ m.linkedin }}">LinkedIn ↗</a>{% endif %}
         {% if m.email != "" %}<a href="mailto:{{ m.email }}">Mail</a>{% endif %}
       </p>
       {%- endif -%}
