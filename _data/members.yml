@@ -23,13 +23,13 @@
 #   blog: ""
 #   email: ""
 
-- key: seika
+- key: SeiKa
   name: 김예준
   handle: SeiKa
   role: 소장
   lead: true
   affiliations:
-    - 화이트햇스쿨 4기
+    - 화이트햇스쿨 4기 TOP 20
     - HSPACE KNIGHTS
     - HSPACE KNIGHTS FRONTIER
   career:
@@ -117,7 +117,7 @@
   handle: Haeun322
   role: 안드로이드 앱 해킹 및 커널 연구원
   affiliations:
-    - 화이트햇스쿨 4기
+    - 화이트햇스쿨 4기 TOP 20
     - 경희대학교 컴퓨터공학과 HacKHU
     - 한국디지털미디어고등학교 21HD (Graduated)
   career:
