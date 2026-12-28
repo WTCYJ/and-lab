@@ -16,7 +16,7 @@ github: WTCYJ        # GitHub 조직/계정 이름
 # 비워 두면 태그가 생기지 않는다.
 webmaster_verifications:
   google: brWp1WPU91VCTgGF-0B0A02_BJkoARaVZS-3VuMMlS0
-email: yejunkim2000@gmail.com   # 연락용 메일. Contact 폼도 이 주소로 보낸다
+email: andlab0905@gmail.com   # 공개 연락처와 메일 링크. 문의 양식의 수신처는 Web3Forms에서 별도로 관리한다.
 
 nav:
   - { title: 연구, url: /#research }

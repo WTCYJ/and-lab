@@ -373,6 +373,14 @@ code, pre, kbd { font-variant-ligatures: none; }
 .member a:hover .member-name, .author-card a:hover .author-name { color: var(--accent); }
 img.avatar { object-fit: cover; padding: 0; }
 
+.team-application {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px;
+  margin-bottom: 32px; padding-left: 16px; border-left: 2px solid var(--accent);
+  color: var(--ink-2);
+}
+.team-application p { text-wrap: balance; }
+.team-application strong { color: var(--ink); }
+.team-application .text-link { margin-top: 0; }
 .team-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 20px; padding-bottom: 96px; }
 .team-card {
   padding: 32px; scroll-margin-top: 88px;
