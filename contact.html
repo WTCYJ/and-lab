@@ -14,8 +14,6 @@ permalink: /contact/
       <li><span class="mono gt">&gt;</span> 블로그 글에 대한 질문과 정정</li>
     </ul>
 
-    {% include team-application.html %}
-
     <div class="contact-direct">
       <p class="mono dim">메일로 바로 보내기</p>
       <a class="contact-mail mono" href="mailto:{{ site.email }}">{{ site.email }}</a>
@@ -47,12 +45,22 @@ permalink: /contact/
       <span>분류</span>
       <select name="분류">
         <option>협업·프로젝트 제안</option>
+        <option>팀원 지원</option>
         <option>스터디·랩 참여</option>
         <option>강연·멘토링</option>
         <option>글 관련 질문</option>
         <option>기타</option>
       </select>
     </label>
+
+    <div id="portfolio-field" hidden>
+      <label class="field">
+        <span>포트폴리오 링크</span>
+        <input type="url" name="포트폴리오 링크" placeholder="https://example.com/portfolio" aria-describedby="portfolio-note" disabled>
+      </label>
+      <p class="form-note" id="portfolio-note">팀원으로 지원하실 때는 포트폴리오 링크도 함께 입력해 주세요.</p>
+    </div>
+    <noscript><p class="form-note">팀원으로 지원하실 때는 내용에 포트폴리오 링크도 함께 적어 주세요.</p></noscript>
 
     <label class="field">
       <span>내용</span>

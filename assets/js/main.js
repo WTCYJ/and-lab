@@ -11,6 +11,24 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
+  // 다른 분류로 바꾸면 입력한 포트폴리오 링크는 전송하지 않는다.
+  var portfolioField = document.getElementById('portfolio-field');
+  if (portfolioField) {
+    var portfolio = portfolioField.querySelector('input');
+    var category = portfolio.form.elements.namedItem('분류');
+    var subject = portfolio.form.elements.namedItem('subject');
+    var defaultSubject = subject.value;
+    var updateContact = function () {
+      var applying = category.value === '팀원 지원';
+      portfolioField.hidden = !applying;
+      portfolio.disabled = !applying;
+      subject.value = applying ? '[AND-LAB] 팀원 지원' : defaultSubject;
+    };
+    category.addEventListener('change', updateContact);
+    window.addEventListener('pageshow', updateContact);
+    updateContact();
+  }
+
   var prose = document.querySelector('.post .prose');
   if (prose) {
     // 표는 가로 스크롤 래퍼로 감싼다(모바일에서 페이지가 옆으로 밀리지 않게)

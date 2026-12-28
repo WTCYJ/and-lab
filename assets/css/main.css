@@ -373,14 +373,6 @@ code, pre, kbd { font-variant-ligatures: none; }
 .member a:hover .member-name, .author-card a:hover .author-name { color: var(--accent); }
 img.avatar { object-fit: cover; padding: 0; }
 
-.team-application {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px;
-  margin-bottom: 32px; padding-left: 16px; border-left: 2px solid var(--accent);
-  color: var(--ink-2);
-}
-.team-application p { text-wrap: balance; }
-.team-application strong { color: var(--ink); }
-.team-application .text-link { margin-top: 0; }
 .team-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 20px; padding-bottom: 96px; }
 .team-card {
   padding: 32px; scroll-margin-top: 88px;
@@ -596,6 +588,7 @@ img.avatar { object-fit: cover; padding: 0; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .contact-form .btn { justify-self: start; cursor: pointer; border: 0; }
 .form-note { font-size: .82rem; color: var(--ink-3); line-height: 1.6; }
+#portfolio-note { margin-top: 6px; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 860px) { .contact { grid-template-columns: 1fr; gap: 40px; } }
 @media (max-width: 600px) { .field-row { grid-template-columns: 1fr; } .contact-form { padding: 22px; } }
