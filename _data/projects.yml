@@ -3,6 +3,7 @@
 - title: 한국외대 셔틀 서비스 보안 점검
   id: hufs-shuttle
   status: done
+  summary: 웹·앱·API에서 역할별 접근 권한과 위치 정보 처리 방식을 점검했습니다.
 - title: 취약 앱 실습 시리즈
   status: active
   area: app
