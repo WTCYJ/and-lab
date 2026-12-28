@@ -53,14 +53,12 @@ permalink: /contact/
       </select>
     </label>
 
-    <div id="portfolio-field" hidden>
-      <label class="field">
-        <span>포트폴리오 링크</span>
-        <input type="url" name="포트폴리오 링크" placeholder="https://example.com/portfolio" aria-describedby="portfolio-note" disabled>
-      </label>
-      <p class="form-note" id="portfolio-note">팀원으로 지원하실 때는 포트폴리오 링크도 함께 입력해 주세요.</p>
+    <div id="portfolio-field">
+      <div class="field">
+        <p id="portfolio-note">팀원 지원 시 <label for="portfolio-url">포트폴리오 링크</label>를 함께 첨부해 주세요.</p>
+        <input id="portfolio-url" type="url" name="포트폴리오 링크" placeholder="https://example.com/portfolio" aria-describedby="portfolio-note">
+      </div>
     </div>
-    <noscript><p class="form-note">팀원으로 지원하실 때는 내용에 포트폴리오 링크도 함께 적어 주세요.</p></noscript>
 
     <label class="field">
       <span>내용</span>
@@ -71,3 +69,24 @@ permalink: /contact/
     <p class="form-note">보낸 내용은 Web3Forms를 거쳐 AND-LAB 메일로 전달됩니다. 답장에만 쓰고 다른 곳에 쓰지 않아요.</p>
   </form>
 </div>
+
+<script>
+  // 공통 스크립트의 로딩 여부와 무관하게 양식과 함께 초기화한다.
+  (function () {
+    var field = document.getElementById('portfolio-field');
+    var portfolio = document.getElementById('portfolio-url');
+    var category = portfolio.form.elements.namedItem('분류');
+    var subject = portfolio.form.elements.namedItem('subject');
+    var defaultSubject = subject.value;
+    function updateContact() {
+      var applying = category.value === '팀원 지원';
+      field.hidden = !applying;
+      portfolio.disabled = !applying;
+      subject.value = applying ? '[AND-LAB] 팀원 지원' : defaultSubject;
+    }
+    category.addEventListener('input', updateContact);
+    category.addEventListener('change', updateContact);
+    window.addEventListener('pageshow', updateContact);
+    updateContact();
+  })();
+</script>

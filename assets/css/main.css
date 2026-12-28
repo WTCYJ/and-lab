@@ -588,7 +588,8 @@ img.avatar { object-fit: cover; padding: 0; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .contact-form .btn { justify-self: start; cursor: pointer; border: 0; }
 .form-note { font-size: .82rem; color: var(--ink-3); line-height: 1.6; }
-#portfolio-note { margin-top: 6px; }
+#portfolio-note { color: var(--ink); font-size: .95rem; line-height: 1.55; text-wrap: balance; }
+#portfolio-note label { color: var(--link); font-weight: 700; white-space: nowrap; cursor: text; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 @media (max-width: 860px) { .contact { grid-template-columns: 1fr; gap: 40px; } }
 @media (max-width: 600px) { .field-row { grid-template-columns: 1fr; } .contact-form { padding: 22px; } }
