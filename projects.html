@@ -13,11 +13,11 @@ permalink: /projects/
   <h2 class="group-title"><span class="status status-{{ kv[0] }}"></span>{{ kv[1] }} <span class="mono dim">{{ items.size }}</span></h2>
   <ul class="project-grid">
     {%- for p in items -%}
-    <li class="project-card">
-      <p class="mono dim">{{ site.topics[p.area].name }}</p>
-      <h3>{% if p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
-      <p>{{ p.summary }}</p>
-      <ul class="chips">{% for s in p.stack %}<li>{{ s }}</li>{% endfor %}</ul>
+    <li class="project-card"{% if p.id %} id="{{ p.id | escape }}"{% endif %}>
+      {% if p.area %}<p class="mono dim">{{ site.topics[p.area].name }}</p>{% endif %}
+      <h3>{% if p.link and p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+      {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+      {% if p.stack.size > 0 %}<ul class="chips">{% for s in p.stack %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
     </li>
     {%- endfor -%}
   </ul>

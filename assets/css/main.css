@@ -354,13 +354,14 @@ code, pre, kbd { font-variant-ligatures: none; }
 .status { width: 9px; height: 9px; border-radius: 50%; background: var(--ink-3); }
 .status-active { background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
 .status-planned { background: var(--amber); }
-.project-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.project-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
 .project-card { display: flex; flex-direction: column; gap: 10px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-2); }
 .project-card .dim { font-size: .76rem; }
 .project-card h3 { font-size: 1.12rem; }
 .project-card h3 a:hover { color: var(--accent); }
 .project-card p:not(.dim) { color: var(--ink-2); font-size: .94rem; line-height: 1.7; }
 .project-card .chips { margin-top: auto; padding-top: 6px; }
+.project-card:has(> h3:only-child) { align-self: start; }
 
 .about { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; padding-bottom: 96px; }
 .about .prose h2:first-child { margin-top: 0; }

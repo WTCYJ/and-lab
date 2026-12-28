@@ -1,5 +1,8 @@
 # 프로젝트 목록. status: active | done | planned
-# 아래는 예시 항목이다. 실제 프로젝트로 바꿔 쓰면 된다.
+# 분야, 설명, 기술 목록, 링크는 필요한 경우에만 작성한다.
+- title: 한국외대 셔틀 서비스 보안 점검
+  id: hufs-shuttle
+  status: done
 - title: 취약 앱 실습 시리즈
   status: active
   area: app
