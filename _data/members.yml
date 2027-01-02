@@ -26,7 +26,7 @@
 - key: SeiKa
   name: 김예준
   handle: SeiKa
-  role: 소장
+  role: 연구소장
   lead: true
   affiliations:
     - 화이트햇스쿨 4기 TOP 20
@@ -34,7 +34,7 @@
     - HSPACE KNIGHTS FRONTIER
   career:
     - status: 현
-      title: 컨설턴트
+      title: 컨설턴트 및 전문 강사
       org: 유니브 컨설팅
     - status: 전
       title: 메가스터디 SW 입시센터 강사
@@ -138,7 +138,7 @@
 - key: danielcho
   name: 조민규
   handle: danielcho02
-  role: 포너블·리버싱 연구원
+  role: 안드로이드 앱 해킹 및 도구 개발 연구원
   affiliations:
     - 화이트햇스쿨 4기
     - 경희대학교 컴퓨터공학과 HacKHU 회장
