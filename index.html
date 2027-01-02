@@ -1,20 +1,33 @@
 ---
 layout: default
 body_class: home
+title: 안드로이드 보안 연구실 안드랩
+description: 안드랩(AND-LAB)은 안드로이드 보안 연구실입니다. 앱부터 커널, 하드웨어까지 직접 분석하고 연구 결과를 공유합니다.
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchOrganization",
+  "name": {{ site.title | jsonify }},
+  "alternateName": "안드랩",
+  "url": {{ '/' | absolute_url | jsonify }},
+  "logo": {{ '/assets/img/app-icon.png' | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }}
+}
+</script>
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="prompt mono"><span class="ps">root@and-lab:~#</span> whoami<span class="caret"></span></p>
+      <div class="prompt mono" data-nosnippet><span class="ps">root@and-lab:~#</span> whoami<span class="caret"></span></div>
       <h1>AND<em>-LAB</em></h1>
-      <p class="lead">{{ site.description }}</p>
-      <div class="hero-cta">
+      <p class="lead">{{ page.description }}</p>
+      <div class="hero-cta" data-nosnippet>
         <a class="btn btn-primary" href="{{ '/blog/' | relative_url }}">기술 블로그 읽기</a>
         <a class="btn" href="#research">연구 분야 보기</a>
       </div>
     </div>
 
-    <div class="hero-visual" aria-hidden="true">
+    <div class="hero-visual" aria-hidden="true" data-nosnippet>
       <div class="phone">
         <span class="punch"></span>
         {% include mark.html id="hero" class="mark-hero" %}
@@ -22,7 +35,7 @@ body_class: home
       </div>
     </div>
   </div>
-  <a class="scroll-cue" href="#research" aria-label="연구 분야로 내려가기">Scroll</a>
+  <a class="scroll-cue" href="#research" aria-label="연구 분야로 내려가기"><span data-nosnippet>Scroll</span></a>
 </section>
 
 <section id="research" class="section">
